@@ -19,6 +19,14 @@
       "reason": "Stub between the bridge and the southbound ramp terminal; same marking evidence as the bridge (3 m and 17 m stations)."
     },
     {
+      "way": "23349992",
+      "set": {
+        "lanes": "3",
+        "turn:lanes": "left|through|through"
+      },
+      "reason": "Eastbound over the bridge. OSM has 2 lanes until the last 50 m. Markings show a solid left-lane line and a dashed through-lane line at every station sampled from 17 m to 100 m, which is 1 left + 2 through."
+    },
+    {
       "way": "198466356",
       "set": {
         "lanes": "3"
