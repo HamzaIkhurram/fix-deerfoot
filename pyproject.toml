@@ -1,0 +1,21 @@
+[project]
+name = "fix-deerfoot"
+version = "0.0.1"
+description = "Evidence-first traffic simulation of 32 Avenue NE and Deerfoot Trail, Calgary"
+requires-python = ">=3.12"
+dependencies = [
+  "eclipse-sumo",
+  "sumolib",
+  "shapely",
+  "pyproj",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
