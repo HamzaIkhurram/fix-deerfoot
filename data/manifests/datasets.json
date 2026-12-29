@@ -1,0 +1,144 @@
+{
+ "quality_classes": {
+  "A": "observed or authoritative",
+  "B": "derived from measured data",
+  "C": "documented model",
+  "D": "assumed",
+  "E": "synthetic test fixture"
+ },
+ "datasets": [
+  {
+   "id": "osm-32ave",
+   "publisher": "OpenStreetMap contributors",
+   "source_url": "https://api.openstreetmap.org/api/0.6/map?bbox=-114.045,51.075,-114.008,51.088",
+   "acquired": "2026-12-29",
+   "crs": "EPSG:4326",
+   "method": "Volunteer mapping",
+   "license": "ODbL 1.0",
+   "redistributable": true,
+   "quality": "B",
+   "local_path": "data/raw/osm_32ave_20261229.osm.xml.gz",
+   "processing": "Filtered to drivable highway ways, their nodes and turn restrictions; editor names removed",
+   "limitations": "Lane counts wrong or missing on four 32 Avenue segments; see data/overrides_32ave.json",
+   "sha256": "5542d32a9181fd10bc171b1b155a44b03ddfdcc84e10a38fe4855a2d17da4d6c"
+  },
+  {
+   "id": "coc-road-marking-lines",
+   "publisher": "City of Calgary",
+   "source_url": "https://data.calgary.ca/d/5yff-va5a",
+   "acquired": "2026-12-29",
+   "observed": "Features modified 2018-01 to 2026-08",
+   "crs": "EPSG:4326",
+   "method": "City marking inventory; positional accuracy not stated",
+   "license": "Open Government Licence - City of Calgary (https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa)",
+   "redistributable": true,
+   "quality": "A",
+   "local_path": "data/raw/coc_road_marking_lines_32ave.geojson",
+   "processing": "Spatial filter only",
+   "limitations": "Bridge markings were last modified 2018-01. Line types only: no arrows or stop lines",
+   "sha256": "fb3e08ecf5419e5f17774cf424d548bd75885b218bcc08fa86f3ca222b76774d"
+  },
+  {
+   "id": "coc-bridges",
+   "publisher": "City of Calgary",
+   "source_url": "https://data.calgary.ca/d/vchq-db2i",
+   "acquired": "2026-12-29",
+   "method": "Asset inventory",
+   "license": "Open Government Licence - City of Calgary (https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa)",
+   "redistributable": true,
+   "quality": "A",
+   "limitations": "Bridge 382.134 has no deck width or length recorded"
+  },
+  {
+   "id": "coc-traffic-signals",
+   "publisher": "City of Calgary",
+   "source_url": "https://data.calgary.ca/d/qr97-4jvx",
+   "acquired": "2026-12-29",
+   "method": "Asset inventory",
+   "license": "Open Government Licence - City of Calgary (https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa)",
+   "redistributable": true,
+   "quality": "A",
+   "limitations": "Locations and install dates only; no phasing or timing"
+  },
+  {
+   "id": "coc-volumes-2018",
+   "publisher": "City of Calgary",
+   "source_url": "https://data.calgary.ca/d/wwf6-cpsg",
+   "acquired": "2026-12-29",
+   "units": "average daily weekday vehicles, two-way",
+   "method": "Adjusted counts",
+   "license": "Open Government Licence - City of Calgary (https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa)",
+   "redistributable": true,
+   "quality": "B",
+   "limitations": "General representation of volume, not peak or turning flows"
+  },
+  {
+   "id": "coc-volumes-2019",
+   "publisher": "City of Calgary",
+   "source_url": "https://data.calgary.ca/d/qeqv-tb2c",
+   "acquired": "2026-12-29",
+   "units": "average daily weekday vehicles, two-way",
+   "method": "Adjusted counts",
+   "license": "Open Government Licence - City of Calgary (https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa)",
+   "redistributable": true,
+   "quality": "B",
+   "limitations": "As 2018"
+  },
+  {
+   "id": "coc-volumes-2024",
+   "publisher": "City of Calgary",
+   "source_url": "https://data.calgary.ca/d/cauu-7hnw",
+   "acquired": "2026-12-29",
+   "units": "WAADT on provincial sections",
+   "method": "Alberta Transportation counts",
+   "license": "Open Government Licence - City of Calgary (https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa)",
+   "redistributable": true,
+   "quality": "B",
+   "limitations": "Our spatial query returned Deerfoot sections only, no 32 Avenue section"
+  },
+  {
+   "id": "coc-travel-times",
+   "publisher": "City of Calgary",
+   "source_url": "https://data.calgary.ca/d/aeb8-fh2w",
+   "acquired": "2026-12-29",
+   "units": "minutes",
+   "method": "Live feed, latest value only",
+   "license": "Open Government Licence - City of Calgary (https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa)",
+   "redistributable": true,
+   "quality": "A",
+   "limitations": "Freeway corridors only; needs archiving to be useful; no 32 Avenue segment"
+  },
+  {
+   "id": "caltracs",
+   "publisher": "City of Calgary",
+   "source_url": "https://trafficcounts.calgary.ca/",
+   "acquired": null,
+   "method": "Intersection turning movement counts and 24 h counts",
+   "license": "calgary.ca Terms of Use: personal, non-commercial, no redistribution, no automated extraction",
+   "redistributable": false,
+   "quality": "A (not acquired)",
+   "limitations": "Automated extraction is prohibited by the site terms. Counts must be downloaded by hand and kept out of this public repository"
+  },
+  {
+   "id": "signal-timing",
+   "publisher": "City of Calgary",
+   "source_url": null,
+   "acquired": null,
+   "license": "Unknown",
+   "redistributable": null,
+   "quality": "A (not acquired)",
+   "limitations": "Not found in open data. Needs a request to the City, or a field stopwatch survey"
+  },
+  {
+   "id": "deerfoot-study-2020",
+   "publisher": "City of Calgary and Alberta Transportation",
+   "source_url": "https://www.calgary.ca/content/dam/www/engage/documents/deerfoot-trail/Deerfoot-Trail-Final-Report.pdf",
+   "acquired": "2026-12-29",
+   "method": "Planning study report",
+   "license": "calgary.ca Terms of Use: personal, non-commercial, no redistribution, no automated extraction",
+   "redistributable": false,
+   "quality": "B",
+   "limitations": "Read through the project-site copy; cited, not stored"
+  }
+ ]
+}

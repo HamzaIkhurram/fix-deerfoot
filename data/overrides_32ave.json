@@ -1,0 +1,44 @@
+{
+  "purpose": "Lane-count corrections applied to the OpenStreetMap extract before network generation.",
+  "evidence": "coc-road-marking-lines (City of Calgary road marking survey). Station = metres east of the westbound stop line at the southbound ramp terminal (lon -114.0347442).",
+  "overrides": [
+    {
+      "way": "23349987",
+      "set": {
+        "lanes": "3",
+        "turn:lanes": "left|through|through"
+      },
+      "reason": "OSM has 2 westbound lanes over most of the bridge. Markings show a solid left-lane line and a dashed through-lane line at every station sampled from 17 m to 100 m, which is 1 left + 2 through."
+    },
+    {
+      "way": "4648103",
+      "set": {
+        "lanes": "3",
+        "turn:lanes": "left|through|through"
+      },
+      "reason": "Stub between the bridge and the southbound ramp terminal; same marking evidence as the bridge (3 m and 17 m stations)."
+    },
+    {
+      "way": "198466356",
+      "set": {
+        "lanes": "3"
+      },
+      "reason": "Untagged in OSM. Markings on both sides (297 m, 332 m, 402 m) show at least 3 westbound lanes."
+    },
+    {
+      "way": "198466360",
+      "set": {
+        "lanes": "4"
+      },
+      "reason": "Untagged in OSM. Markings show 3 lanes at 470-486 m and a fourth (right-turn) lane at 402-450 m. Modelled as 4 lanes for the whole ~95 m link, which overstates the right-turn lane by up to ~50 m."
+    },
+    {
+      "way": "196614955",
+      "split_lon": -114.02402,
+      "set_after": {
+        "lanes": "3"
+      },
+      "reason": "OSM has 2 lanes throughout. The second lane line is present at 540-740 m and absent at 760 m and beyond, so the third lane starts near 750 m."
+    }
+  ]
+}
