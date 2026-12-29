@@ -27,7 +27,8 @@ def sha256(p: Path) -> str:
 def write_routes(cfg: dict, sc: dict, path: Path) -> None:
     root = ET.Element("routes")
     ET.SubElement(root, "vType", id="car", **{k: str(v) for k, v in cfg["vehicle_type"].items()})
-    flows = {"left": sc["left_per_cycle"] * 3600 / cfg["cycle_s"], "through": sc["through_vph"], "side": sc["side_vph"]}
+    flows = {"left": sc["left_per_cycle"] * 3600 / cfg["cycle_s"], "through": sc["through_vph"], "side": sc["side_vph"],
+             "eastbound": sc.get("eastbound_vph", 0)}
     for name, vph in flows.items():
         if vph <= 0:
             continue
@@ -36,6 +37,14 @@ def write_routes(cfg: dict, sc: dict, path: Path) -> None:
         period = f"exp({1 / gap:.8f})" if sc.get("random_arrivals", True) else f"{gap:.6f}"
         ET.SubElement(root, "flow", id=name, type="car", begin="0", end=str(cfg["demand_s"]), period=period,
                       departLane="best", departSpeed="max", **{"from": r["from"], "to": r["to"]})
+    if sc.get("block_receiving_ramp"):
+        # One parked vehicle per lane of the southbound on-ramp for the whole run.
+        end = cfg["demand_s"] + cfg["clearance_s"]
+        for lane in range(2):
+            v = ET.Element("vehicle", id=f"blocker.{lane}", type="car", depart="0", departLane=str(lane), departPos="20")
+            ET.SubElement(v, "route", edges=cfg["receiving_ramp"])
+            ET.SubElement(v, "stop", lane=f"{cfg['receiving_ramp']}_{lane}", endPos="30", duration=str(end + 1))
+            root.insert(1, v)
     ET.ElementTree(root).write(path)
 
 
@@ -79,9 +88,11 @@ def analyse(cfg: dict, net: Path, d: Path) -> dict:
     C, T = cfg["cycle_s"], cfg["demand_s"]
     path = cfg["left_path_to_stop_line"]
     arr, dep, unserved = [], [], 0
-    trips: dict[str, list[float]] = {"left": [], "through": [], "side": []}
+    trips: dict[str, list[float]] = {"left": [], "through": [], "side": [], "eastbound": []}
     for t in ET.parse(d / "trip.xml").getroot().iter("tripinfo"):
         kind = t.get("id").split(".")[0]
+        if kind == "blocker":
+            continue
         # Vehicles that never got in or never got out keep their elapsed time; none are dropped.
         trips[kind].append(max(0.0, float(t.get("duration"))) + float(t.get("departDelay")))
     for v in ET.parse(d / "veh.xml").getroot().iter("vehicle"):
@@ -120,6 +131,7 @@ def analyse(cfg: dict, net: Path, d: Path) -> dict:
         "tail_m_max": max((f for _, f in tail), default=0.0),
         "reach_s": reach,
         "mean_trip_s": {k: mean(v) for k, v in trips.items()},
+        "network_vehicle_hours": sum(map(sum, trips.values())) / 3600,
     }
 
 
@@ -163,7 +175,8 @@ def main(cfg_path: str) -> None:
             "tail_m_at_cycle_10": ci95([r["tail_m_at_cycle_10"] for r in rs]),
             "reach_s_median": {k: (st.median(v) if (v := [r["reach_s"][k] for r in rs if r["reach_s"][k] is not None]) else None,
                                    f"{sum(r['reach_s'][k] is not None for r in rs)}/{len(rs)} runs") for k in cfg["landmarks_m"]},
-            "mean_trip_s": {k: ci95([r["mean_trip_s"][k] for r in rs]) for k in ("left", "through", "side") if rs[0]["mean_trip_s"][k] is not None},
+            "mean_trip_s": {k: ci95([r["mean_trip_s"][k] for r in rs]) for k in ("left", "through", "side", "eastbound") if rs[0]["mean_trip_s"][k] is not None},
+            "network_vehicle_hours": ci95([r["network_vehicle_hours"] for r in rs]),
             "teleports": sum(r["teleports"] for r in rs),
             "vehicles_unaccounted": sum(r["loaded"] - r["finished"] - r["running_end"] - r["waiting_end"] for r in rs),
         }

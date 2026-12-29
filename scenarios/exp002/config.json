@@ -1,0 +1,175 @@
+{
+ "id": "EXP-002",
+ "question": "Does giving the westbound left more green still help once eastbound traffic pays for it?",
+ "status": "EXPLORATORY",
+ "assumptions_class_D": [
+  "Cycle length 120 s at every signal",
+  "Fixed plans, zero offsets: protected left with its own through lanes, then through, then side road or ramp",
+  "Westbound through 900 veh/h and 12 Street 100 veh/h",
+  "Default Krauss car following with 7.5 m standing spacing",
+  "Green time stands in for any treatment that gives 12 or 15 per cycle; no dual-left or diverging diamond geometry is modelled",
+  "Eastbound through demand swept from 0 to 1500 veh/h because no count is available; no ramp or Deerfoot mainline traffic"
+ ],
+ "cycle_s": 120,
+ "side_green_s": 30,
+ "left_green_s": 15,
+ "demand_s": 2400,
+ "clearance_s": 4200,
+ "step_s": 1,
+ "workers": 2,
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "free_flow_to_stop_line_s": 95,
+ "sb_terminal_tls": "GS_cluster_2578967893_2578967909",
+ "vehicle_type": {
+  "length": 5.0,
+  "minGap": 2.5,
+  "accel": 2.6,
+  "decel": 4.5,
+  "sigma": 0.5,
+  "tau": 1.0,
+  "speedFactor": "normc(1,0.1,0.8,1.2)"
+ },
+ "left_path_to_stop_line": [
+  "196614955#0",
+  "196614955#2",
+  "1966149559999#0",
+  "198466360",
+  "198466356#0",
+  "478779214#0",
+  "474588248",
+  "1270577295",
+  "200878999#0",
+  "474588247"
+ ],
+ "routes": {
+  "left": {
+   "from": "196614955#0",
+   "to": "1272503460"
+  },
+  "through": {
+   "from": "196614955#0",
+   "to": "23349692"
+  },
+  "side": {
+   "from": "-1232577479",
+   "to": "23349692"
+  },
+  "eastbound": {
+   "from": "23335045",
+   "to": "198466375#2"
+  }
+ },
+ "landmarks_m": {
+  "left_bay_full": 270,
+  "12_street_west_signal": 358,
+  "12_street_east_signal": 520,
+  "one_kilometre": 1000
+ },
+ "scenarios": [
+  {
+   "id": "G18_EB0",
+   "left_per_cycle": 15,
+   "sb_left_green_s": 18,
+   "through_vph": 900,
+   "side_vph": 100,
+   "eastbound_vph": 0
+  },
+  {
+   "id": "G29_EB0",
+   "left_per_cycle": 15,
+   "sb_left_green_s": 29,
+   "through_vph": 900,
+   "side_vph": 100,
+   "eastbound_vph": 0
+  },
+  {
+   "id": "G34_EB0",
+   "left_per_cycle": 15,
+   "sb_left_green_s": 34,
+   "through_vph": 900,
+   "side_vph": 100,
+   "eastbound_vph": 0
+  },
+  {
+   "id": "G18_EB900",
+   "left_per_cycle": 15,
+   "sb_left_green_s": 18,
+   "through_vph": 900,
+   "side_vph": 100,
+   "eastbound_vph": 900
+  },
+  {
+   "id": "G29_EB900",
+   "left_per_cycle": 15,
+   "sb_left_green_s": 29,
+   "through_vph": 900,
+   "side_vph": 100,
+   "eastbound_vph": 900
+  },
+  {
+   "id": "G34_EB900",
+   "left_per_cycle": 15,
+   "sb_left_green_s": 34,
+   "through_vph": 900,
+   "side_vph": 100,
+   "eastbound_vph": 900
+  },
+  {
+   "id": "G18_EB1200",
+   "left_per_cycle": 15,
+   "sb_left_green_s": 18,
+   "through_vph": 900,
+   "side_vph": 100,
+   "eastbound_vph": 1200
+  },
+  {
+   "id": "G29_EB1200",
+   "left_per_cycle": 15,
+   "sb_left_green_s": 29,
+   "through_vph": 900,
+   "side_vph": 100,
+   "eastbound_vph": 1200
+  },
+  {
+   "id": "G34_EB1200",
+   "left_per_cycle": 15,
+   "sb_left_green_s": 34,
+   "through_vph": 900,
+   "side_vph": 100,
+   "eastbound_vph": 1200
+  },
+  {
+   "id": "G18_EB1500",
+   "left_per_cycle": 15,
+   "sb_left_green_s": 18,
+   "through_vph": 900,
+   "side_vph": 100,
+   "eastbound_vph": 1500
+  },
+  {
+   "id": "G29_EB1500",
+   "left_per_cycle": 15,
+   "sb_left_green_s": 29,
+   "through_vph": 900,
+   "side_vph": 100,
+   "eastbound_vph": 1500
+  },
+  {
+   "id": "G34_EB1500",
+   "left_per_cycle": 15,
+   "sb_left_green_s": 34,
+   "through_vph": 900,
+   "side_vph": 100,
+   "eastbound_vph": 1500
+  }
+ ],
+ "green_selection": "Greens of 18, 29 and 34 s were chosen from a one-seed saturated sweep (30 arrivals per cycle) as the values giving about 7, 12 and 15 discharges per cycle.",
+ "queue_gap_m": 60,
+ "receiving_ramp": "251712887"
+}

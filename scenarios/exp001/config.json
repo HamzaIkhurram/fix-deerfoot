@@ -16,7 +16,7 @@
  "demand_s": 2400,
  "clearance_s": 4200,
  "step_s": 1,
- "workers": 4,
+ "workers": 2,
  "seeds": [
   1,
   2,
@@ -64,6 +64,10 @@
   "side": {
    "from": "-1232577479",
    "to": "23349692"
+  },
+  "eastbound": {
+   "from": "23335045",
+   "to": "198466375#2"
   }
  },
  "landmarks_m": {
@@ -111,5 +115,6 @@
   }
  ],
  "green_selection": "Greens of 18, 29 and 34 s were chosen from a one-seed saturated sweep (30 arrivals per cycle) as the values giving about 7, 12 and 15 discharges per cycle.",
- "queue_gap_m": 60
+ "queue_gap_m": 60,
+ "receiving_ramp": "251712887"
 }

@@ -3,9 +3,9 @@
  "label": "SIMULATED / UNVALIDATED / conditional on assumed demand and signals",
  "sumo": "Eclipse SUMO sumo 1.29.0",
  "inputs": {
-  "config": "1f4d5e22781b69e730dbfd35e0510742c5e163e1555abe429593b46710c9564f",
+  "config": "4a49c0095788c6e7959403cfd3b532b95a173b7c4f7f6d20978f7baf386e31b5",
   "osm": "5542d32a9181fd10bc171b1b155a44b03ddfdcc84e10a38fe4855a2d17da4d6c",
-  "overrides": "407b0b668de048d215437d54da8a98db131dca44abf7bc5414c1a948ec711ce6"
+  "overrides": "bc798ea32feb20385565ba268b9fd3ec7926ada7a7b8ed612ce2760a8033df3d"
  },
  "seeds": [
   1,
@@ -22,20 +22,20 @@
  "scenarios": {
   "S7_UNIFORM": {
    "discharge_per_cycle": [
-    7.57,
-    0.1
+    7.61,
+    0.11
    ],
    "queue_after_10_cycles": [
-    75,
-    0.75
+    74.7,
+    0.59
    ],
    "queue_after_last_cycle": [
-    151.3,
-    1.62
+    150.6,
+    1.82
    ],
    "tail_m_at_cycle_10": [
-    618.72,
-    15.99
+    619.82,
+    10.67
    ],
    "reach_s_median": {
     "left_bay_full": [
@@ -51,47 +51,51 @@
      "10/10 runs"
     ],
     "one_kilometre": [
-     2185.0,
+     2225.0,
      "10/10 runs"
     ]
    },
    "mean_trip_s": {
     "left": [
-     1417.67,
-     16.09
+     1396.81,
+     19.21
     ],
     "through": [
-     388.46,
-     11.94
+     376.29,
+     14.55
     ],
     "side": [
-     313.77,
-     7.2
+     324.66,
+     42.35
     ]
    },
+   "network_vehicle_hours": [
+    185.16,
+    3.62
+   ],
    "teleports": 0,
    "vehicles_unaccounted": 0
   },
   "S7": {
    "discharge_per_cycle": [
-    7.62,
-    0.1
+    7.56,
+    0.11
    ],
    "queue_after_10_cycles": [
-    70.5,
-    8.46
+    70.6,
+    7.91
    ],
    "queue_after_last_cycle": [
-    142.1,
-    10.88
+    143.3,
+    10.58
    ],
    "tail_m_at_cycle_10": [
-    580.0,
-    71.48
+    585.75,
+    65.84
    ],
    "reach_s_median": {
     "left_bay_full": [
-     555.0,
+     560.0,
      "10/10 runs"
     ],
     "12_street_west_signal": [
@@ -99,59 +103,63 @@
      "10/10 runs"
     ],
     "12_street_east_signal": [
-     1040.0,
+     1065.0,
      "10/10 runs"
     ],
     "one_kilometre": [
-     2120.0,
-     "6/10 runs"
+     2300.0,
+     "7/10 runs"
     ]
    },
    "mean_trip_s": {
     "left": [
-     1345.63,
-     102.73
+     1361.82,
+     106.6
     ],
     "through": [
-     373.13,
-     39.44
+     375.78,
+     39.26
     ],
     "side": [
-     301.56,
-     12.11
+     300.41,
+     8.92
     ]
    },
+   "network_vehicle_hours": [
+    179.85,
+    19.32
+   ],
    "teleports": 0,
    "vehicles_unaccounted": 0
   },
   "S12": {
    "discharge_per_cycle": [
-    12.84,
+    12.85,
     0.14
    ],
    "queue_after_10_cycles": [
-    33.4,
-    7.47
+    33.2,
+    7.7
    ],
    "queue_after_last_cycle": [
-    51.2,
-    10.2
+    50.8,
+    10.47
    ],
    "tail_m_at_cycle_10": [
-    273.04,
-    71.99
+    266.95,
+    61.8
    ],
    "reach_s_median": {
     "left_bay_full": [
-     930.0,
+     1290.0,
      "9/10 runs"
     ],
     "12_street_west_signal": [
-     1750.0,
+     1530.0,
      "7/10 runs"
     ],
     "12_street_east_signal": [
-     1865.0,
+     1875.0,
      "2/10 runs"
     ],
     "one_kilometre": [
@@ -161,46 +169,50 @@
    },
    "mean_trip_s": {
     "left": [
-     439.23,
-     65.43
+     435.62,
+     63.73
     ],
     "through": [
-     283.5,
-     6.18
+     282.6,
+     5.19
     ],
     "side": [
-     270.58,
-     6.06
+     269.65,
+     5.82
     ]
    },
+   "network_vehicle_hours": [
+    87.68,
+    7.74
+   ],
    "teleports": 0,
    "vehicles_unaccounted": 0
   },
   "S15": {
    "discharge_per_cycle": [
-    14.29,
-    0.54
+    14.33,
+    0.53
    ],
    "queue_after_10_cycles": [
-    22.5,
-    5.41
+    22.1,
+    5.76
    ],
    "queue_after_last_cycle": [
-    25.4,
-    5.26
+    24.5,
+    5.14
    ],
    "tail_m_at_cycle_10": [
-    187.14,
-    51.41
+    181.06,
+    65.42
    ],
    "reach_s_median": {
     "left_bay_full": [
-     1465.0,
-     "4/10 runs"
+     1050.0,
+     "3/10 runs"
     ],
     "12_street_west_signal": [
-     null,
-     "0/10 runs"
+     1050.0,
+     "1/10 runs"
     ],
     "12_street_east_signal": [
      null,
@@ -213,37 +225,41 @@
    },
    "mean_trip_s": {
     "left": [
-     305.22,
-     19.25
+     303.33,
+     19.46
     ],
     "through": [
-     280.28,
-     3.26
+     281.15,
+     4.3
     ],
     "side": [
-     267.81,
-     3.89
+     267.79,
+     4.33
     ]
    },
+   "network_vehicle_hours": [
+    76.36,
+    3.29
+   ],
    "teleports": 0,
    "vehicles_unaccounted": 0
   },
   "CONTROL": {
    "discharge_per_cycle": [
-    5.14,
-    0.33
+    5.16,
+    0.35
    ],
    "queue_after_10_cycles": [
-    6.3,
-    1.55
+    6,
+    1.58
    ],
    "queue_after_last_cycle": [
-    8.1,
-    1.92
+    7.9,
+    2.12
    ],
    "tail_m_at_cycle_10": [
-    33.98,
-    10.78
+    36.08,
+    10.05
    ],
    "reach_s_median": {
     "left_bay_full": [
@@ -265,18 +281,22 @@
    },
    "mean_trip_s": {
     "left": [
-     255.86,
-     3.97
+     254.77,
+     3.31
     ],
     "through": [
-     271.04,
-     4.14
+     269.43,
+     3.87
     ],
     "side": [
-     263.9,
-     2.96
+     262.51,
+     2.97
     ]
    },
+   "network_vehicle_hours": [
+    55.79,
+    2.03
+   ],
    "teleports": 0,
    "vehicles_unaccounted": 0
   }
