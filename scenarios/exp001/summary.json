@@ -1,0 +1,294 @@
+{
+ "experiment": "EXP-001",
+ "label": "SIMULATED / UNVALIDATED / conditional on assumed demand and signals",
+ "sumo": "Eclipse SUMO sumo 1.29.0",
+ "inputs": {
+  "config": "1f4d5e22781b69e730dbfd35e0510742c5e163e1555abe429593b46710c9564f",
+  "osm": "5542d32a9181fd10bc171b1b155a44b03ddfdcc84e10a38fe4855a2d17da4d6c",
+  "overrides": "407b0b668de048d215437d54da8a98db131dca44abf7bc5414c1a948ec711ce6"
+ },
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "scenarios": {
+  "S7_UNIFORM": {
+   "discharge_per_cycle": [
+    7.57,
+    0.1
+   ],
+   "queue_after_10_cycles": [
+    75,
+    0.75
+   ],
+   "queue_after_last_cycle": [
+    151.3,
+    1.62
+   ],
+   "tail_m_at_cycle_10": [
+    618.72,
+    15.99
+   ],
+   "reach_s_median": {
+    "left_bay_full": [
+     560.0,
+     "10/10 runs"
+    ],
+    "12_street_west_signal": [
+     690.0,
+     "10/10 runs"
+    ],
+    "12_street_east_signal": [
+     1030.0,
+     "10/10 runs"
+    ],
+    "one_kilometre": [
+     2185.0,
+     "10/10 runs"
+    ]
+   },
+   "mean_trip_s": {
+    "left": [
+     1417.67,
+     16.09
+    ],
+    "through": [
+     388.46,
+     11.94
+    ],
+    "side": [
+     313.77,
+     7.2
+    ]
+   },
+   "teleports": 0,
+   "vehicles_unaccounted": 0
+  },
+  "S7": {
+   "discharge_per_cycle": [
+    7.62,
+    0.1
+   ],
+   "queue_after_10_cycles": [
+    70.5,
+    8.46
+   ],
+   "queue_after_last_cycle": [
+    142.1,
+    10.88
+   ],
+   "tail_m_at_cycle_10": [
+    580.0,
+    71.48
+   ],
+   "reach_s_median": {
+    "left_bay_full": [
+     555.0,
+     "10/10 runs"
+    ],
+    "12_street_west_signal": [
+     690.0,
+     "10/10 runs"
+    ],
+    "12_street_east_signal": [
+     1040.0,
+     "10/10 runs"
+    ],
+    "one_kilometre": [
+     2120.0,
+     "6/10 runs"
+    ]
+   },
+   "mean_trip_s": {
+    "left": [
+     1345.63,
+     102.73
+    ],
+    "through": [
+     373.13,
+     39.44
+    ],
+    "side": [
+     301.56,
+     12.11
+    ]
+   },
+   "teleports": 0,
+   "vehicles_unaccounted": 0
+  },
+  "S12": {
+   "discharge_per_cycle": [
+    12.84,
+    0.14
+   ],
+   "queue_after_10_cycles": [
+    33.4,
+    7.47
+   ],
+   "queue_after_last_cycle": [
+    51.2,
+    10.2
+   ],
+   "tail_m_at_cycle_10": [
+    273.04,
+    71.99
+   ],
+   "reach_s_median": {
+    "left_bay_full": [
+     930.0,
+     "9/10 runs"
+    ],
+    "12_street_west_signal": [
+     1750.0,
+     "7/10 runs"
+    ],
+    "12_street_east_signal": [
+     1865.0,
+     "2/10 runs"
+    ],
+    "one_kilometre": [
+     null,
+     "0/10 runs"
+    ]
+   },
+   "mean_trip_s": {
+    "left": [
+     439.23,
+     65.43
+    ],
+    "through": [
+     283.5,
+     6.18
+    ],
+    "side": [
+     270.58,
+     6.06
+    ]
+   },
+   "teleports": 0,
+   "vehicles_unaccounted": 0
+  },
+  "S15": {
+   "discharge_per_cycle": [
+    14.29,
+    0.54
+   ],
+   "queue_after_10_cycles": [
+    22.5,
+    5.41
+   ],
+   "queue_after_last_cycle": [
+    25.4,
+    5.26
+   ],
+   "tail_m_at_cycle_10": [
+    187.14,
+    51.41
+   ],
+   "reach_s_median": {
+    "left_bay_full": [
+     1465.0,
+     "4/10 runs"
+    ],
+    "12_street_west_signal": [
+     null,
+     "0/10 runs"
+    ],
+    "12_street_east_signal": [
+     null,
+     "0/10 runs"
+    ],
+    "one_kilometre": [
+     null,
+     "0/10 runs"
+    ]
+   },
+   "mean_trip_s": {
+    "left": [
+     305.22,
+     19.25
+    ],
+    "through": [
+     280.28,
+     3.26
+    ],
+    "side": [
+     267.81,
+     3.89
+    ]
+   },
+   "teleports": 0,
+   "vehicles_unaccounted": 0
+  },
+  "CONTROL": {
+   "discharge_per_cycle": [
+    5.14,
+    0.33
+   ],
+   "queue_after_10_cycles": [
+    6.3,
+    1.55
+   ],
+   "queue_after_last_cycle": [
+    8.1,
+    1.92
+   ],
+   "tail_m_at_cycle_10": [
+    33.98,
+    10.78
+   ],
+   "reach_s_median": {
+    "left_bay_full": [
+     null,
+     "0/10 runs"
+    ],
+    "12_street_west_signal": [
+     null,
+     "0/10 runs"
+    ],
+    "12_street_east_signal": [
+     null,
+     "0/10 runs"
+    ],
+    "one_kilometre": [
+     null,
+     "0/10 runs"
+    ]
+   },
+   "mean_trip_s": {
+    "left": [
+     255.86,
+     3.97
+    ],
+    "through": [
+     271.04,
+     4.14
+    ],
+    "side": [
+     263.9,
+     2.96
+    ]
+   },
+   "teleports": 0,
+   "vehicles_unaccounted": 0
+  }
+ },
+ "lifecycle": [
+  "DRAFT",
+  "INPUTS_VALIDATED",
+  "NETWORK_VALIDATED",
+  "READY",
+  "RUNNING",
+  "COMPLETED",
+  "VERIFIED"
+ ],
+ "lifecycle_note": "VERIFIED means vehicle conservation and no teleports. It does not mean empirically validated."
+}
