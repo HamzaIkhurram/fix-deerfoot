@@ -15,9 +15,10 @@ Needs [uv](https://docs.astral.sh/uv/) and Python 3.12 or newer. SUMO is install
 uv sync --locked
 uv run pytest -q
 PYTHONPATH=src uv run python -m fixdeerfoot.experiment scenarios/exp001/config.json
+PYTHONPATH=src uv run python -m fixdeerfoot.experiment scenarios/exp002/config.json
 ```
 
-The experiment writes `out/EXP-001/summary.json`, which should match `scenarios/exp001/summary.json`.
+Each run writes `out/<experiment>/summary.json`, which should match the `summary.json` beside its config.
 
 ## Data
 

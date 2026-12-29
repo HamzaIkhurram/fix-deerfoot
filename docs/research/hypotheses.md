@@ -10,11 +10,11 @@ demand and signals (EXP-001) and cannot confirm a claim about the real road.
 | H03 | About 15 arrivals per cycle | UNTESTED | No source found | Turning counts (B1) |
 | H04 | About 7 discharged per cycle | UNTESTED | No source found | Timing (B2) and a discharge count |
 | H05 | About 80 queued after ten cycles | UNTESTED | Arithmetic follows from H03 and H04: 10 × (15 − 7) = 80. Simulated: 71 ± 8 at 7.6 discharged per cycle | Field queue count |
-| H06 | Queue reaches about 1 km | INCONCLUSIVE | One public comment in the City's 2016 consultation reports a "1 km wait" for this exact movement in the PM. 80 vehicles in one lane at 7.5 m is about 600 m, so H05 and H06 do not match at the same moment. Simulated: 1 km reached in 6 of 10 runs, median about 35 min | Field queue observation |
-| H07 | Spillback reaches 12 Street in about 20 min | UNTESTED | There are two 12 Street signals, about 360 m and 520 m from the stop line. Simulated: about 12 min and 17 min | Timed observation |
-| H08 | The queue blocks unrelated through traffic | UNTESTED | Mechanism is plausible: the left lane holds about 270 m, then the queue occupies a through lane. Simulated mean through trip: 373 s against 271 s in the control | Travel times by movement |
+| H06 | Queue reaches about 1 km | INCONCLUSIVE | One public comment in the City's 2016 consultation reports a "1 km wait" for this exact movement in the PM. 80 vehicles in one lane at 7.5 m is about 600 m, so H05 and H06 do not match at the same moment. Simulated: 1 km reached in 7 of 10 runs, median about 38 min | Field queue observation |
+| H07 | Spillback reaches 12 Street in about 20 min | UNTESTED | There are two 12 Street signals, about 360 m and 520 m from the stop line. Simulated: about 12 min and 18 min | Timed observation |
+| H08 | The queue blocks unrelated through traffic | UNTESTED | Mechanism is plausible: the left lane holds about 270 m, then the queue occupies a through lane. Simulated mean through trip: 376 s against 269 s in the control | Travel times by movement |
 | H09 | The jughandle would do little for this queue | PARTIALLY_SUPPORTED | The 2020 Deerfoot Trail Study gives its purpose as removing weaving between the northbound off-ramp and the left turn to 12 Street, which is a different movement | Simulation with counts |
-| H10 | A dual left discharges about 12 per cycle | UNTESTED | Even if true, 12 is below 15, so the queue still grows | Lane geometry, receiving lanes, timing |
+| H10 | A dual left discharges about 12 per cycle | UNTESTED | Even if true, 12 is below 15, so the queue still grows. Extra green for this movement can cost eastbound traffic more than it saves (EXP-002) | Lane geometry, receiving lanes, timing |
 | H11 | A dual left costs under CAD 500,000 | UNTESTED | No estimate found | Alberta unit costs and a scope |
 | H12 | A diverging diamond handles about 15 per cycle | UNTESTED | At 15 arrivals this is a degree of saturation of 1.0, with no margin for variation | Crossover design and simulation |
 | H13 | Trip falls from about 30 to 5 min | UNTESTED | No measurement found | Before travel times |

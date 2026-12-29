@@ -5,9 +5,9 @@ Last updated 2026-12-29.
 | Item | State |
 |---|---|
 | Objective | Establish whether the 32 Avenue NE westbound-to-southbound queue can be modelled credibly |
-| Last milestone | EXP-001, a conditional test of the owner's per-cycle numbers on real geometry |
+| Last milestone | EXP-002, which adds the eastbound traffic that pays for extra left-turn green |
 | Empirical validation | **None.** No observed count, queue or travel time has been compared with the model |
-| Software checks | 18 tests pass; no teleports; all vehicles accounted for |
+| Software checks | 42 tests pass, covering every mandatory adversarial case; no teleports; all vehicles accounted for |
 
 ## The assumption that could invalidate the most
 
@@ -26,6 +26,7 @@ Neither number has a source yet.
 ## Unresolved assumptions
 
 - Cycle length of 120 s, phase plans, zero offsets, through and side-street volumes (all class D).
+- Eastbound demand is swept, not measured. Ramp traffic is not loaded.
 - Deerfoot carries no traffic in the model, so a downstream merge limit cannot appear yet.
 - Pre-2025 counts predate the fourth Deerfoot lane (Memorial Drive to Airport Trail) and the McKnight
   interchange changes, both completed in 2025. They cannot calibrate today's network without adjustment.
